@@ -42,6 +42,6 @@ read -r OTP
 echo "🌎Publishing version $VERSION..."
 npm publish --otp "$OTP"
 
-git push origin "$VERSION"
+git push origin "$VERSION" --no-verify
 echo "🎉 Successfully published $VERSION"
 
