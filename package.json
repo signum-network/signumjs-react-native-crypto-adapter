@@ -1,6 +1,6 @@
 {
   "name": "@signumjs/react-native-expo-crypto-adapter",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "This is the React Native Expo implementation of the CryptoAdapter for @signumjs/crypto",
   "keywords": [
     "signum",
@@ -25,6 +25,7 @@
   },
   "scripts": {
     "build": "tsc",
+    "prepare": "npm run build",
     "compile": "tsc",
     "test": "vitest run",
     "test:ci": "vitest run --coverage",
@@ -33,7 +34,7 @@
   "peerDependencies": {
     "react-native": ">=0.60.0",
     "@signumjs/crypto": "^2.0.6",
-    "expo": "^53.0.11"
+    "expo": ">=53 <56"
   },
   "dependencies": {
     "aes-js": "^3.1.2",
